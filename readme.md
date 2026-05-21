@@ -3,10 +3,16 @@
 ## Descripción del Proyecto
 Este proyecto analiza en profundidad las tasas de abandono en las universidades españolas. Mediante un proceso de ingeniería de datos (ETL) automatizado con Python, se extraen, limpian y enriquecen los datos brutos proporcionados por fuentes oficiales. El objetivo final es consolidar esta información para su análisis visual e interactivo en plataformas de Business Intelligence, permitiendo identificar patrones sociodemográficos y académicos clave en la deserción universitaria.
 
+**Contexto Académico:** Este proyecto ha sido desarrollado como caso práctico integral para la asignatura de **Sistemas de Información / Análisis de Datos** del Grado en Ciencia de Datos de la Universidad Europea de Valencia (UEV).
+
 **Autores:** Yiao Tang, Juan Marques, Alba Blasco, Judith Morales, Silvia Garbayo (Grupo 4).
 
 ## Fuente de Datos Oficial
-Los datos analizados provienen del **SIIU** (Sistema Integrado de Información Universitaria), perteneciente al **Ministerio de Ciencia, Innovación y Universidades** del Gobierno de España.
+Los datos analizados provienen del **SIIU** (Sistema Integrado de Información Universitaria), perteneciente a la Secretaría General de Universidades del Gobierno de España.
+
+* **Institución:** Ministerio de Ciencia, Innovación y Universidades.
+* **Dataset:** Tasas de abandono del estudio (cohortes de nuevo ingreso en el estudio) por ámbito de estudio y sexo.
+* **Portal web y descarga de datos:** 🔗 [Estadística de rendimiento académico (SIIU)](https://www.ciencia.gob.es/Ministerio/Estadisticas/SIIU/Rendimiento.html)
 
 ## Arquitectura del Pipeline de Datos
 
