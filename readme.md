@@ -7,6 +7,14 @@ Este proyecto analiza en profundidad las tasas de abandono en las universidades 
 
 **Autores:** Yiao Tang, Juan Marques, Alba Blasco, Judith Morales, Silvia Garbayo (Grupo 4).
 
+## 🚀 Acceso Directo al Dashboard Interactivo (Looker Studio)
+
+El resultado principal y entregable visual de este proyecto se encuentra desplegado y disponible públicamente. Puedes explorar el cuadro de mando interactivo, aplicar filtros por curso académico, género, comunidad autónoma o tipo de institución a través del siguiente enlace:
+
+🔗 **[Ver Informe Activo en Looker Studio](https://datastudio.google.com/s/pNVUK794UDQ)**
+
+---
+
 ## Fuente de Datos Oficial
 Los datos analizados provienen del **SIIU** (Sistema Integrado de Información Universitaria), perteneciente a la Secretaría General de Universidades del Gobierno de España.
 
@@ -16,7 +24,7 @@ Los datos analizados provienen del **SIIU** (Sistema Integrado de Información U
 
 ## Arquitectura del Pipeline de Datos
 
-A continuación se muestra el flujo de procesamiento de los datos, desde el archivo original hasta su visualización final:
+A continuación se muestra el flujo de procesamiento de los datos, desde el archivo original hasta su visualización final en la plataforma de BI:
 
 ```mermaid
 graph TD
@@ -77,12 +85,7 @@ Excluyendo las universidades de ámbito nacional (a distancia), se observan clar
 * **Factor Temporal:** El abandono alcanza su pico máximo durante el **primer año de grado**. Si el alumno logra superar este "filtro", la probabilidad de deserción disminuye drásticamente en el segundo y tercer año.
 * **Brecha de Género:** En la evolución temporal y en la práctica totalidad de las disciplinas analizadas, los **hombres** presentan tasas de abandono sistemáticamente superiores a las de las mujeres.
 
-## Dashboard Interactivo (Looker Studio)
-
-El resultado del análisis visual se encuentra disponible públicamente. Puedes explorar el dashboard interactivo en el siguiente enlace:
-🔗 **[Ver Informe en Looker Studio](https://datastudio.google.com/s/pNVUK794UDQ)**
-
-## Requisitos del Sistema y Librerías
+## 📋 Requisitos del Sistema y Librerías
 
 Para ejecutar los scripts de limpieza y transformación de datos, es necesario contar con un entorno de Python y las siguientes librerías instaladas:
 
@@ -97,7 +100,7 @@ Puedes instalar todas las dependencias ejecutando:
 pip install pandas numpy openpyxl xlrd
 ```
 
-## Instrucciones de Ejecución
+## 🚀 Instrucciones de Ejecución
 
 Si deseas replicar el proceso ETL en tu máquina local, sigue estos pasos desde la raíz del proyecto:
 
@@ -115,7 +118,7 @@ Si deseas replicar el proceso ETL en tu máquina local, sigue estos pasos desde 
    ```
    *Esto generará el archivo final `abandono_final_enriquecido.xlsx` en la carpeta `data/processed/`.*
 
-## Estructura del Repositorio
+## 🗂️ Estructura del Repositorio
 
 ```text
 ├── data/
